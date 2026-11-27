@@ -1,0 +1,21 @@
+@'
+# Maven
+target/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignore
